@@ -4,7 +4,7 @@
 
 
 **Commands**
-* [Compatibility](Compatibility)
+* [SimpleCommand](SimpleCommand)
 * [Installation](Installation)
 * [Upgrading / Migration](Upgrading)
 
