@@ -1,0 +1,39 @@
+**About**
+* **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
+* **[Issues & Questions](Common-Issues)**
+
+
+**Commands**
+* [Compatibility](Compatibility)
+* [Installation](Installation)
+* [Upgrading / Migration](Upgrading)
+
+
+**Tools**
+* **[BungeeCord](BungeeCord)**
+* **[Discord](Discord)**
+* [Channels](Channels)
+
+
+**Conversation**
+* [Performance](Performance)
+* [Chat Bots](Chat-Bots)
+
+
+**Menu**
+* [Soft Mute](Soft-Mute)
+
+**Orion**
+* [Getting Help The Right Way](Getting-Help-The-Right-Way)
+* [Use Right Encoding](Use-Right-Encoding)
+* [Useful Links](Useful-Links)
+
+**Listeners**
+* [Create Listeners](Create-Event-Listeners)
+**SimpleFlatDatabase**
+
+**PlayerCache**
+
+**Runnable**
+
+**SimpleEnchantment**
