@@ -2,9 +2,12 @@
 This command simply scaffolds a class that extends 'SimpleSettings'. We only insert one method in by default.
 
 ## Command
-The format of this command is: `fo make:settings <name>`
+The format of this command is: 
+<br/>
+`fo make:settings <name>`
 
 For example:
+<br/>
 `fo make:settings PlayerSettings`
 
 ## Result
