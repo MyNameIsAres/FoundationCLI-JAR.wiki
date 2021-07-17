@@ -1,0 +1,36 @@
+# Create a Rank class
+
+This command scaffolds a class that extends the Rank class from Project Orion. It imports all the necessary classes includes a constructor and two standard methods.
+
+By convention, we add the word 'Rank' as the postfix. If you omit this postfix from the command line, we automatically add it back for you.
+
+## Command
+The standard format of this command is: `fo make:rank <name>`
+
+For example:
+`fo make:rank Builder`
+
+## Result
+
+```java
+public class Builder extends Rank {
+
+    protected Builder() {
+        super("builder", ChatColor.GREEN);
+    } 
+
+    @Override
+    protected boolean canUpgrade(final Player player, final PlayerCache cache, final Rank rank) {
+        return false;
+    }
+
+    @Override
+    public Rank getNext() {
+        return null;
+    }
+    
+}
+```
+
+## Warning
+We don't currently import the Rank class. This may change in a future version.
