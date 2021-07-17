@@ -26,4 +26,4 @@ public class ZombieKing extends Boss {
 ```
 
 ## Warning
-We don't currently import the Boss class. This is going to change in the next version!
+We don't currently import the Boss class. This is going to change in the next version! We also currently have an incorrect postfix/prefix set. This is also to be fixed in a future update.
