@@ -7,7 +7,7 @@ By convention, we add the word 'Menu' as the postfix. If you omit this postfix f
 ## Command
 The standard format of this command is: `fo make:menu <name>`
 
-For example: fo make:cmd QuestMenu
+For example: `fo make:menu QuestMenu`
 
 ## Result
 The result of this example is:
