@@ -1,6 +1,6 @@
 # Create a Menu class
 
-This command creates a standard Menu class from the Foundation package. We import the Menu and ItemStack class, include an empty constructor, and two standard methods. 
+This command creates a class that extends the Menu class from Foundation. We import the Menu and ItemStack class, include an empty constructor, and two standard methods. 
 
 By convention, we add the word 'Menu' as the postfix. If you omit this postfix from the command line, we automatically add it back for you.
 
