@@ -32,10 +32,10 @@
 * [Quest](Quest)
 * [Class](Class)
 
-   **Boss**
-   * [Boss](Boss)
-   * [BossSkill](BossSkill)
-   * [NPC](NPC)
+**Boss**
+* [Boss](Boss)
+* [BossSkill](BossSkill)
+* [NPC](NPC)
 
 **Listeners**
 * [Event Listeners](Event-Listeners)
