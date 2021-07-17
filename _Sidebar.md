@@ -21,7 +21,7 @@
 
 
 **Menu**
-* [Soft Mute](Soft-Mute)
+* [Menu](Menu)
 
 **Orion**
 * [Getting Help The Right Way](Getting-Help-The-Right-Way)
