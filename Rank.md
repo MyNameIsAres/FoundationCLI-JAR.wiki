@@ -33,4 +33,4 @@ public class Builder extends Rank {
 ```
 
 ## Warning
-We don't currently import the Rank class. This may change in a future version.
+We don't currently import the Rank class. This is going to change in the next version!
