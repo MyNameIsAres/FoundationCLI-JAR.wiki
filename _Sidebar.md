@@ -22,6 +22,8 @@
 
 **Menu**
 * [Menu](Menu)
+* [MenuPagged](MenuPagged)
+* [MenuQuantifiable](MenuQuantifiable)
 
 **Orion**
 * [Getting Help The Right Way](Getting-Help-The-Right-Way)
