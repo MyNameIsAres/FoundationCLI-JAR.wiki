@@ -1,36 +1,29 @@
-# Create a (Player) Class (..class)
+# Create a Boss class
 
-This command scaffolds a class that extends the (Player) Class from Project Orion. It imports all the necessary classes includes a constructor and four standard methods.
+This command scaffolds a class that extends the Boss class from Project Orion. It imports the necessary classes and includes a protected constructor based on the standards from Project Orion.
 
 By convention, we add the word 'Class' as the postfix. If you omit this postfix from the command line, we automatically add it back for you.
 
 ## Command
-The standard format of this command is: `fo make:class <name>`
+The standard format of this command is: `fo make:boss <name>`
 
 For example:
-`fo make:class Warrior`
+`fo make:boss ZombieKing`
 
 ## Result
 
 ```java
-public class Warrior extends ClassBase {
+public class ZombieKing extends Boss {
 
-    protected Warrior() {
-        super("Warrior")
+    protected ZombieKing() {
+        super("ZombieKing", EntityType.SKELETON);
+
+        setCustomName("ZombieKing");
+        setHealth(10.0);
     }
 
-
-    @Override
-    protected boolean canUpgrade(final Player player, final PlayerCache cache, final int nextTier) {
-	return false;
-    }
-
-    @Override
-    protected void onUpgrade(final Player player, final int nextTier) {
-
-    }
 }
 ```
 
 ## Warning
-We don't currently import the (Player) Class class. This is going to change in the next version!
+We don't currently import the Boss class. This is going to change in the next version!
