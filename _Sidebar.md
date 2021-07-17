@@ -1,5 +1,5 @@
 **About**
-* **[Home]()
+* [Home](Home)
 * [Installation](Installation)
 * [Issues & Questions](Common-Issues)
 
