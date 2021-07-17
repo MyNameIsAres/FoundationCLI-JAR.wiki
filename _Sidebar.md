@@ -17,7 +17,7 @@
 
 **Conversation**
 * [SimpleConversation](SimpleConversation)
-* [Chat Bots](Chat-Bots)
+* [SimplePrompt](SimplePrompt)
 
 
 **Menu**
