@@ -1,6 +1,7 @@
 **About**
 * **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
 * **[Issues & Questions](Common-Issues)**
+* [Installation](Installation)
 
 
 **Commands**
