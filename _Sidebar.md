@@ -10,7 +10,7 @@
 
 
 **Tools**
-* **[Tool](Tool)
+* [Tool](Tool)
 * [BlockTool](BlockTool)
 * [Rocket](Rocket)
 
