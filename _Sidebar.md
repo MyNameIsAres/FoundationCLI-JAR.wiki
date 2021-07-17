@@ -29,13 +29,19 @@
 * [Useful Links](Useful-Links)
 
 **Listeners**
-* [Create Listeners](Create-Event-Listeners)
+* [Event Listeners](Event-Listeners)
 
 **SimpleFlatDatabase**
+* [SimpleFlatDatabase](SimpleFlatDatabase)
 
 **PlayerCache**
+* [PlayerCache](PlayerCache)
+
+**Settings**
+* [Settings](Settings)
 
 **Runnable**
-[Runnable Task](Runnable-Task)
+* [Runnable Task](Runnable-Task)
 
 **SimpleEnchantment**
+* [SimpleEnchantment](SimpleEnchantment)
