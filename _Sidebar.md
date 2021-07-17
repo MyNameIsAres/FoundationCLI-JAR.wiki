@@ -28,9 +28,14 @@
 * [MenuTools](MenuTools)
 
 **Orion**
-* [Getting Help The Right Way](Getting-Help-The-Right-Way)
-* [Use Right Encoding](Use-Right-Encoding)
-* [Useful Links](Useful-Links)
+* [Rank](Rank)
+* [Quest](Quest)
+* [Class](Class)
+
+   **Boss**
+   * [Boss](Boss)
+   * [BossSkill](BossSkill)
+   * [NPC](NPC)
 
 **Listeners**
 * [Event Listeners](Event-Listeners)
