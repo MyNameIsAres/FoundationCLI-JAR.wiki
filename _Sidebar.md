@@ -10,9 +10,9 @@
 
 
 **Tools**
-* **[BungeeCord](BungeeCord)**
-* **[Discord](Discord)**
-* [Channels](Channels)
+* **[Tool](Tool)
+* [BlockTool](BlockTool)
+* [Rocket](Rocket)
 
 
 **Conversation**
