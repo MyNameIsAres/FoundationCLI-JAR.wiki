@@ -1,13 +1,13 @@
 **About**
-* **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
-* **[Issues & Questions](Common-Issues)**
+* **[Home]()
 * [Installation](Installation)
+* [Issues & Questions](Common-Issues)
 
 
 **Commands**
 * [SimpleCommand](SimpleCommand)
-* [Installation](Installation)
-* [Upgrading / Migration](Upgrading)
+* [CommandGroup](CommandGroup)
+* [SubCommand](SubCommand)
 
 
 **Tools**
