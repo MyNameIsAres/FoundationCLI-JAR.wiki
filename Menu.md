@@ -28,5 +28,6 @@ public class QuestMenu extends Menu {
     protected String[] getInfo() {
         return super.getInfo();
     }
+}
 
 ```
