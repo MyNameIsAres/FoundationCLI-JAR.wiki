@@ -1,6 +1,6 @@
 # Create a BlockTool class
 
-This class creates a class that extends BlockTools. We import the necessary classes, include a private instance, and three standard methods. 
+This class creates a class that extends BlockTools. We import the necessary classes, include a private instance, a getter, and three standard methods. 
 
 By convention, we add the word 'BlockTools' as the postfix. If you omit this postfix from the command line, we automatically add it back for you.
 
