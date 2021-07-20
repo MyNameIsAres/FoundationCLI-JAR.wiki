@@ -1,11 +1,11 @@
 # Create an event listener
 
-There are two methods to create an event listener. The first approach imports the Listener interface and EventHandler annotation for the developer. The second approach is to pass in an argument as the second parameter. This scaffolds a listener method for you, with basic starting code included.
+There are two options to create an event listener. The first option imports the Listener interface and EventHandler annotation for the developer. The second option is to pass in an argument as the second parameter. This scaffolds a listener method for you, with basic starting code included.
 
 This command creates a class with "Listener" attached as the postfix as per common conventions. If you choose to omit the word 'Listener', it will be added to the class name for you.
 
-## Approach 1: A standard Listener
-This approach expects a name as its only argument. The standard format is: `fo make:listener <name>`
+## Option 1: A standard Listener
+This option expects a name as its only argument. The standard format is: `fo make:listener <name>`
 
 The command can be written as:
 <br/>
@@ -13,8 +13,8 @@ The command can be written as:
 
 Both create a PlayerListener class with the Listener interface and Eventhandler annotation, respectively. 
 
-## Approach 2: Scaffold a specific Listener
-The second approach expects a second argument to be passed in. This second argument is a pre-defined string. Each string corresponds to a method to scaffold a Listener for you.
+## Option 2: Scaffold a specific Listener
+The second option expects a second argument to be passed in. This second argument is a pre-defined string. Each string corresponds to a method to scaffold a Listener for you.
 
 FoundationCLI currently has 20 pre-defined event listeners. All these listeners are commonly used in Project Orion and are commonly found in other Minecraft Java plugin projects.
 
