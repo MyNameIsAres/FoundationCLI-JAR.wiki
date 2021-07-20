@@ -16,7 +16,7 @@ Both create a PlayerListener class with the Listener interface and Eventhandler 
 ## Option 2: Scaffold a specific Listener
 The second option expects a second argument to be passed in. This second argument is a pre-defined string. Each string corresponds to a method to scaffold a Listener for you.
 
-FoundationCLI currently has 20 pre-defined event listeners. All these listeners are commonly used in Project Orion and are commonly found in other Minecraft Java plugin projects.
+FoundationCLI currently has 20 pre-defined event listeners. All these listeners are commonly used in Project Orion and are commonly found in other Minecraft plugins.
 
 The format for this command is: `fo make:listener <name> <eventType>`
 
