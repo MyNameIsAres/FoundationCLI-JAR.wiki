@@ -7,7 +7,7 @@ It's important that you first add a respective key and value before using a comm
 
 The FoundationCLI package contains a default `foundation.yml` file. In a future version of this project, this file will be used to create default or 'fallback' paths.
 
-## An example
+## Example foundation.yml
 ```yaml
 
 project_path: org/geminicraft/betterclaims
@@ -37,6 +37,8 @@ quest_location: /quest/models
 The main point of this project is to provide commands to the developer. The project alias (recommended to be `fo`) is a command on its own. 
 A complete list of commands can be found in this Wiki.
 
+### Help options
+Each command has a respective 'help argument'. Type out the command and add the argument `-h` at the end.
 
 ## Warning
 An incorrect key or value pair may throw an error. How the error is handled is to be improved in a future update.
