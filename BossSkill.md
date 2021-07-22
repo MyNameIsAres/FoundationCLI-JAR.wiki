@@ -16,7 +16,7 @@ For example:
 public class BossSkillThrow extends BossSkill {
 
     public BossSkillThrow () {
-        super("throw");
+        super("Throw");
     }
 
 }
