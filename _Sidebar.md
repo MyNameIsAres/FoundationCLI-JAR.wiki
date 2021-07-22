@@ -1,7 +1,8 @@
 **About**
 * [Home](Home)
 * [Installation](Installation)
-* [Issues & Questions](Common-Issues)
+* [Issues & Questions](Issues-and-Questions)
+* [How to use](How-To-Use)
 
 
 **Commands**
