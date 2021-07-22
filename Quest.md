@@ -2,20 +2,20 @@
 
 This command scaffolds a class that extends the Questclass from Project Orion. It imports all the necessary classes includes a constructor and four standard methods.
 
-By convention, we add the word 'Quest' as the postfix. If you omit this postfix from the command line, we automatically add it back for you.
+By convention, we add the word 'Quest' as the prefix. If you omit this prefix from the command line, we automatically add it back for you.
 
 ## Command
 The standard format of this command is: `fo make:quest <name>`
 
 For example:
-`fo make:quest CollectItemsQuest `
+`fo make:quest QuestCollectItems `
 
 ## Result
 
 ```java
-public class CollectItemsQuest  extends Quest {
+public class QuestCollectItems extends Quest {
 
-    protected CollectItemsQuest() {
+    protected QuestCollectItems () {
         super("collectitems");
     }
 
@@ -42,6 +42,3 @@ public class CollectItemsQuest  extends Quest {
     }
 }
 ```
-
-## Warning
-We don't currently import the Quest class. This is going to change in the next version!
