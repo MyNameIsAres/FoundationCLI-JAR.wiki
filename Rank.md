@@ -2,7 +2,7 @@
 
 This command scaffolds a class that extends the Rank class from Project Orion. It imports all the necessary classes includes a constructor and two standard methods.
 
-By convention, we add the word 'Rank' as the postfix. If you omit this postfix from the command line, we automatically add it back for you.
+By convention, we add the word 'Rank' as the prefix. If you omit this prefix from the command line, we automatically add it back for you.
 
 ## Command
 The standard format of this command is: `fo make:rank <name>`
@@ -13,9 +13,9 @@ For example:
 ## Result
 
 ```java
-public class Builder extends Rank {
+public class RankBuilder extends Rank {
 
-    protected Builder() {
+    protected RankBuilder Builder() {
         super("builder", ChatColor.GREEN);
     } 
 
