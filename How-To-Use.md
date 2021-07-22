@@ -33,7 +33,7 @@ quest_location: /quest/models
 | npc_location                    | `make:npc`                 |
 | player_cache_location           | `make:cache`               |
 
-# Commands
+## Commands
 The main point of this project is to provide commands to the developer. The project alias (recommended to be `fo`) is a command on its own. 
 A complete list of commands can be found in this Wiki.
 
