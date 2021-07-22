@@ -22,6 +22,9 @@ Create an alias of your choice in the `.bashcr` file. Personally, I chose `fo`, 
 ### Example
 `alias fo 'java -jar C:\\Users\\JohnDoe\\FoundationCLI\\FoundationCLI-1.0.jar'`
 
+### Warning
+The examples in this Wiki all assume the alias is `fo`. If you set a different alias, you obviously can't use `fo`, so remember to change that to your respective alias.
+
 
 
 
