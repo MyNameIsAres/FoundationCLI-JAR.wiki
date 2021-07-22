@@ -31,6 +31,3 @@ public class RankBuilder extends Rank {
     
 }
 ```
-
-## Warning
-We don't currently import the Rank class. This is going to change in the next version!
