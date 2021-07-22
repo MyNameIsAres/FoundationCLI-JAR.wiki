@@ -10,6 +10,9 @@ Clone the FoundationCLI project folder (unzipped) in your user directory. On Win
 
 Clone this repository through Git Bash, Github Desktop, or download it as a ZIP. 
 
+![Imgur Image](https://imgur.com/ml8G0mt.jpg)
+
+
 ## Step 2
 Create a file named `.bashcr` in your user directory. This creates the file where we map our command alias to the JAR file. For Windows users, this file should also be in your `C:\Users\User`directory.
 
