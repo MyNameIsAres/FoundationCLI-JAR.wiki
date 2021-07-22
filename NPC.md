@@ -2,7 +2,7 @@
 
 This command scaffolds a class that extends the BossSkill class from Project Orion. It imports the necessary classes and includes a constructor and a standard method.
 
-By convention, we add the word 'NPC' as the postfix. If you omit this postfix from the command line, we automatically add it back for you.
+By convention, we add the word 'NPC' as the prefix. If you omit this prefixfrom the command line, we automatically add it back for you.
 
 ## Command
 The standard format of this command is: `fo make:npc <name>`
@@ -13,9 +13,9 @@ For example:
 ## Result
 
 ```java
-public class JohnDoeNPC extends NPCCitizen{
+public class NPCJohnDoe extends NPCCitizen{
 
-    public JohnDoeNPC() {
+    public NPCJohnDoe() {
         super("JohnDoe", EntityType.VILLAGER);
     }
 
@@ -31,4 +31,4 @@ public class JohnDoeNPC extends NPCCitizen{
 ```
 
 ## Warning
-We don't currently import the NPC class. This is going to change in the next version! Please keep in mind that the Citizens library is required for an NPC to work properly.
+We don't import the Citizens(hook) class. lease keep in mind that the Citizens library is required for an NPC to work properly.
