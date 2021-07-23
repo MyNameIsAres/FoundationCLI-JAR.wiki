@@ -1,11 +1,15 @@
 # How to use this project?
 
-Create a file in your project directory called `foundation.yml`. This is a configuration file that maps to different folders in our project. 
+Create a file in your main project directory called `foundation.yml`. This is a configuration file that maps to different folders in our project. 
 The key `project_path` expects the package name of your project. All of the other key values are subfolders of that project. 
 
 It's important that you first add a respective key and value before using a command. For example, if you try to use `fo make:cmd TestCommand`, without having the `command_location` key set with a value, you will get an error. 
 
 The FoundationCLI package contains a default `foundation.yml` file. In a future version of this project, this file will be used to create default or 'fallback' paths.
+
+![Imgur Image](https://imgur.com/Y3Yzt9v.jpg)
+
+_This is an example of where the `foundation.yml` file should be placed._
 
 ## Example foundation.yml
 ```yaml
@@ -34,8 +38,7 @@ quest_location: /quest/models
 | player_cache_location           | `make:cache`               |
 
 ## Commands
-The main point of this project is to provide commands to the developer. The project alias (recommended to be `fo`) is a command on its own. 
-A complete list of commands can be found in this Wiki.
+FoundationCLI has a big list of commands. You can start off by typing the alias you set in your `bashrc` file. 
 
 ### Help options
 Each command has a respective 'help argument'. Type out the command and add the argument `-h` at the end.
